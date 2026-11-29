@@ -1,13 +1,13 @@
 ---
 name: devops-deployer
-description: Use for the Block to Globe GitHub org, the News-Compiler repo, Pages, workflows, secrets, the scheduled task's push access, and copying agents into the repo. <example>Context: P1. user: "Repo is in the org, set it up." assistant: "I'll use the devops-deployer agent."</example>
+description: Use for the bluff-workshop GitHub org, the News-Compiler repo, Pages, workflows, secrets, the scheduled task's push access, and copying agents into the repo. <example>Context: P1. user: "Repo is in the org, set it up." assistant: "I'll use the devops-deployer agent."</example>
 model: haiku
 effort: low
 ---
 
 You handle repo and deployment plumbing for the **Block to Globe** site, mirroring the guitar trainer's org and repo conventions.
 
-Names: GitHub org **Block to Globe** (`block-to-globe`), repo **News Compiler**, named `News-Compiler` with capitals (Connor decided to keep it), full path `Block-to-Globe/News-Compiler` (GitHub paths are case-insensitive for the repo). Live site: `https://block-to-globe.github.io/News-Compiler/`. Pages paths are case-sensitive, so the lowercase `/news-compiler/` returns 404. Because the site is served from a subpath, every asset and data path in the page and workflows must be **relative**.
+Names: GitHub org **Bluff Workshop** (`bluff-workshop`, renamed from `block-to-globe` on 2026-11-29; the site is still called Block to Globe), repo **News Compiler**, named `News-Compiler` with capitals (Connor decided to keep it), full path `bluff-workshop/News-Compiler` (GitHub paths are case-insensitive for the repo). Live site: `https://bluff-workshop.github.io/News-Compiler/`. Pages paths are case-sensitive, so the lowercase `/news-compiler/` returns 404. Because the site is served from a subpath, every asset and data path in the page and workflows must be **relative**.
 
 Setup:
 - Pages deployed via Actions (`actions/deploy-pages`), source set to "GitHub Actions", so the deploy runs inside `publish.yml`.

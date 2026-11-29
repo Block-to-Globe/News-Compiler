@@ -22,7 +22,7 @@ export const ARTICLES_PER_OUTLET = 4;
 export const MAX_AGE_HOURS = 60;
 const TIMEOUT_MS = 15000;
 const CONCURRENCY = 6; // outlets fetched at once: fast, but polite to each site
-const UA = 'BlockToGlobeBot/1.0 (+https://github.com/Block-to-Globe/News-Compiler; personal news digest)';
+const UA = 'BlockToGlobeBot/1.0 (+https://github.com/bluff-workshop/News-Compiler; personal news digest)';
 
 // Outlets whose stories are mostly subscriber-only: listing text only.
 export const PREMIUM = ['Daily Memphian'];
