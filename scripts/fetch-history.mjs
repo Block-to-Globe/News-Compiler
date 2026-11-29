@@ -33,7 +33,7 @@ const url = `${BASE}/api/rest_v1/feed/onthisday/selected/${m[2]}/${m[3]}`;
 let res;
 try {
   res = await fetch(url, {
-    headers: { 'user-agent': 'BlockToGlobe/1.0 (https://github.com/Block-to-Globe/News-Compiler)', accept: 'application/json' },
+    headers: { 'user-agent': 'BlockToGlobe/1.0 (https://github.com/bluff-workshop/News-Compiler)', accept: 'application/json' },
     signal: AbortSignal.timeout(10000)
   });
 } catch (e) { bail('fetch failed: ' + e.message); }

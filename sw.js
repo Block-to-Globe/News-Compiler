@@ -23,7 +23,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      // Only this app's own old caches (btg-*): other sites under block-to-globe.github.io (the guitar trainer's
+      // Only this app's own old caches (btg-*): other sites under bluff-workshop.github.io (the guitar trainer's
       // gt-* cache) share this origin's Cache Storage, and must not be wiped on every update.
       .then((keys) => Promise.all(keys.filter((k) => k.startsWith('btg-') && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())

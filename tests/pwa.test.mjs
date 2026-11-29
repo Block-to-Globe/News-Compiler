@@ -60,7 +60,7 @@ test('sw.js: network-first for data/, versioned cache, cleanup, no cross-origin,
   assert.match(s, /startsWith\('data\/'\)/);
   assert.match(s, /networkFirst/);
   assert.match(s, /caches\.delete/);
-  // other apps under block-to-globe.github.io share this origin's caches: only delete our own (btg-*)
+  // other apps under bluff-workshop.github.io share this origin's caches: only delete our own (btg-*)
   assert.match(s, /k\.startsWith\('btg-'\) && k !== CACHE/);
   assert.match(s, /skipWaiting/);
   assert.match(s, /clients\.claim/);

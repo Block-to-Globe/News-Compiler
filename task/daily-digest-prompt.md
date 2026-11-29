@@ -1,6 +1,6 @@
 # Daily digest task
 
-You are the scheduled task behind **Block to Globe**, a short daily news digest. Each run you research the day's news and update `data/digest.json` in the repo `block-to-globe/news-compiler`. Nothing else. This file is the whole job; follow it exactly. It lives in the repo so it can be improved through normal commits.
+You are the scheduled task behind **Block to Globe**, a short daily news digest. Each run you research the day's news and update `data/digest.json` in the repo `bluff-workshop/news-compiler`. Nothing else. This file is the whole job; follow it exactly. It lives in the repo so it can be improved through normal commits.
 
 ## Scope
 
@@ -10,7 +10,7 @@ Leave everything else in the file exactly as it is: `schemaVersion`. A section t
 
 ## Setup
 
-1. Attach the repo with push access (`add_repo` for `block-to-globe/news-compiler`, access `push`) and clone it. Work in the clone.
+1. Attach the repo with push access (`add_repo` for `bluff-workshop/news-compiler`, access `push`) and clone it. Work in the clone.
 2. Read `CLAUDE.md`, `docs/digest-schema.md`, `config/sources.json` and the current `data/digest.json`.
 3. **Load the prefetched feed.** A GitHub Action (`prefetch.yml`) saves the day's headlines, links, dates and short excerpts to the `raw-feed` branch. Run `git fetch --depth=1 origin raw-feed && git show FETCH_HEAD:feed.json > /tmp/feed.json` (outside the clone's work tree, so it can never be committed). Read `fetchedAt` in it. If the file is missing or `fetchedAt` is more than 18 hours old, treat the feed as unavailable, add the note `"feed: prefetch missing or stale, used search only"`, and use the WebSearch fallback for every section. Never run `git add` on anything but `data/digest.json`.
 4. Get today's date and time in America/Chicago (`TZ=America/Chicago date -Iseconds`). The task runs at about 5:32 AM Central. Set `generatedAt` from the output of the `date` command run immediately before writing the file; never type a time.

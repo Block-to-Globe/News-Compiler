@@ -25,9 +25,9 @@ GitHub Action          -->  data/history.json    (this day in history, generated
 
 ## Hosting and paths
 
-Served at `https://block-to-globe.github.io/News-Compiler/`. Always use relative paths (`data/digest.json`, never `/data/digest.json`).
+Served at `https://bluff-workshop.github.io/News-Compiler/`. Always use relative paths (`data/digest.json`, never `/data/digest.json`).
 
-The org's other site (the guitar trainer, `block-to-globe.github.io/guitar-trainer/`) shares this origin, so Cache Storage, localStorage and IndexedDB are shared. The service worker only deletes caches that start with `btg-`, and this site uses no localStorage or IndexedDB. Keep it that way, or prefix any new keys with `btg_`.
+The org's other site (the guitar trainer, `bluff-workshop.github.io/guitar-trainer/`) shares this origin, so Cache Storage, localStorage and IndexedDB are shared. The service worker only deletes caches that start with `btg-`, and this site uses no localStorage or IndexedDB. Keep it that way, or prefix any new keys with `btg_`.
 
 ## Publish workflow (P3)
 
