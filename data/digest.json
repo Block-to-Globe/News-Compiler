@@ -1,141 +1,151 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:34:54-06:00",
+  "generatedAt": "2026-11-29T05:34:29-06:00",
   "sections": {
     "local": {
-      "headline": "Tigers fall to Temple in final seconds; weekend weather looks better",
+      "headline": "Windy, stormy Sunday in the forecast for the Memphis area",
       "body": [
-        "Temple beat the Memphis Tigers 35-31 on Friday, with the game decided in the final seconds, according to University of Memphis Athletics. An ABC News headline said the Owls came back from 17 points down in the fourth quarter of the regular-season finale.",
-        "The Daily Memphian reported that Memphis leaders are looking at bringing the Essence Festival to the city. On the weather front, Action News 5 said Friday that rain and snow were due to move out that night, leaving better conditions for the weekend."
+        "An Action News 5 forecast headline calls for wind and scattered storms Sunday, with cooler weather as the week begins. Separately, Action News 5 and FOX13 headlines reported a shooting off Summer Avenue that left a person injured and a person detained.",
+        "Holiday displays are open in Memphis, including Starry Nights at Shelby Farms Park and Holiday Wonders at Memphis Botanic Garden, Action News 5 reported. It said the drive-through Starry Nights show has 500 displays and over a million lights."
       ],
       "sources": [
         {
-          "title": "Memphis football loses to Temple",
-          "outlet": "University of Memphis Athletics",
-          "url": "https://gotigersgo.com/news/2026/11/27/football-tigers-fall-to-temple-35-31-in-final-seconds"
-        },
-        {
-          "title": "Temple comeback beats Memphis",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/temple-rallies-17-4th-quarter-stun-memphis-35-138490473"
-        },
-        {
-          "title": "City interest in Essence Festival",
-          "outlet": "Daily Memphian",
-          "url": "https://dailymemphian.com/section/business/article/68927/memphis-wants-to-host-essence-festival-of-culture"
-        },
-        {
-          "title": "Rain and snow forecast to clear",
+          "title": "Sunday storms and wind forecast",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/11/27/first-alert-rain-snow-move-out-tonight-leaving-behind-much-better-end-week-start-weekend/"
+          "url": "https://www.actionnews5.com/2026/11/29/windy-sunday-brings-scattered-storms-followed-by-cooler-start-week/"
+        },
+        {
+          "title": "Summer Avenue shooting",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/11/29/1-critical-1-detained-after-shooting-off-summer-avenue/"
+        },
+        {
+          "title": "Person detained after Summer Avenue shooting",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/one-critically-injured-one-detained-after-summer-avenue-shooting/article_79da575e-6ee8-43f6-8e03-a0b8fc409cbc.html"
+        },
+        {
+          "title": "Holiday light displays around Memphis",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/11/28/millions-lights-letters-santa-where-you-can-deck-halls-all-season-long-memphis/"
         }
       ],
-      "updatedAt": "2026-11-28T05:34:54-06:00"
+      "updatedAt": "2026-11-29T05:34:29-06:00"
     },
     "state": {
-      "headline": "State data show gaps in who uses private school vouchers",
+      "headline": "Tennessee beats Vanderbilt 26-12",
       "body": [
-        "Black and Latino families are underrepresented in Tennessee's private school voucher program, according to state Education Department data in a report carried by the Chattanooga Times Free Press. It said 34,999 students are using the $7,530 vouchers this year, while 15% of 41,244 approved applicants declined one. Low-income families were also less likely to use vouchers once approved.",
-        "In Nashville, a moratorium on new data center proposals expires Tuesday, the Chattanooga Times Free Press also reported. A dispute over a project proposed near the Nashville Zoo is due before the Board of Zoning Appeals on Dec. 3."
+        "Tennessee beat Vanderbilt 26-12 on Saturday, according to headlines from ABC News and University of Tennessee Athletics.",
+        "State officials announced $38.4 million in loans statewide this week, including $491,000 for sewer planning and design in Etowah, the Chattanooga Times Free Press reported. In Nashville, the city's electric utility said it has changed its storm response after a January ice storm left more than 230,000 customers without power, WSMV reported. The utility plans to give an early restoration estimate after major storms."
       ],
       "sources": [
         {
-          "title": "Nashville Banner report on voucher program data",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/nov/27/left-behind-by-tennessees-private-school-voucher-program-black-and-latino-low-income-families/"
+          "title": "Tennessee wins over Vanderbilt",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/7-tennessee-beats-vanderbilt-26-12-closing-hosting-138508220"
         },
         {
-          "title": "Nashville data center moratorium nears its end",
+          "title": "Vols record their 10th win",
+          "outlet": "University of Tennessee Athletics",
+          "url": "https://utsports.com/news/2026/11/28/football-5-vols-secure-10th-win-with-26-12-victory-over-vanderbilt"
+        },
+        {
+          "title": "Etowah sewer loan",
           "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/nov/27/nashville-data-center-moratorium-expiring-as-fight-over-zoo-project-reignites/"
+          "url": "https://www.timesfreepress.com/news/2026/nov/28/etowah-gets-491000-loan-for-water-infrastructure-projects/"
+        },
+        {
+          "title": "Nashville utility storm changes",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/11/28/nes-outlines-winter-storm-changes-after-january-ice-storm-left-more-than-230000-without-power/"
         }
       ],
-      "updatedAt": "2026-11-28T05:34:54-06:00"
+      "updatedAt": "2026-11-29T05:34:29-06:00"
     },
     "federal": {
-      "headline": "Thanksgiving storm leaves hundreds of thousands without power",
+      "headline": "Power still out for many after Thanksgiving storm",
       "body": [
-        "More than 500,000 customers in the Midwest and Northeast were still without power Friday afternoon after the Thanksgiving storm, CBS News reported, citing an outage tracking website. The peak topped 800,000 on Thursday night. PBS NewsHour also reported that hundreds of thousands on the East Coast lacked power. New York's Macy's Thanksgiving Day Parade was postponed to Saturday, according to ABC News.",
-        "On trade, many Republicans say they are open to reconsidering some of President Trump's tariffs, according to an Associated Press report carried by PBS NewsHour. It said Democrats, who are set to take control of Congress, may find partners among them."
+        "More than 160,000 households were still without power Saturday morning after the Thanksgiving storm, about a third of them in Pennsylvania, ABC News reported, citing utility data. Macy's Thanksgiving Day Parade was held Saturday in New York after weather forced its first postponement in 100 years, CBS News reported.",
+        "Federal regulators closed Indiana-based United Fidelity Bank on Friday and First Citizens Bank is taking over its assets of nearly $6 billion, The Hill and CNBC reported. Also Friday, a class action backed by the ACLU asked a federal court to block a Justice Department and Homeland Security investigation seeking to identify anonymous online critics of immigration enforcement, PBS NewsHour reported."
       ],
       "sources": [
         {
-          "title": "Storm flooding and power outages",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/"
-        },
-        {
-          "title": "East Coast outages as rain eases",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/heavy-rain-winds-down-as-power-remains-out-for-hundreds-of-thousands-on-the-east-coast"
-        },
-        {
-          "title": "Marching bands adjust to parade delay",
+          "title": "Outages after East Coast storm",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/US/bands-drum-community-support-ensure-postponed-macys-thanksgiving/story?id=138469612"
+          "url": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
         },
         {
-          "title": "Republicans reconsider some tariffs",
+          "title": "Postponed parade held Saturday",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
+        },
+        {
+          "title": "Regulators close Indiana bank",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
+        },
+        {
+          "title": "United Fidelity Bank seized",
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+        },
+        {
+          "title": "ACLU suit over online critics",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/republicans-rethink-tariffs-giving-democrats-an-opening-to-challenge-trump"
+          "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
         }
       ],
-      "updatedAt": "2026-11-28T05:34:54-06:00"
+      "updatedAt": "2026-11-29T05:34:29-06:00"
     },
     "international": {
-      "headline": "US says it disabled a ship trying to pass its blockade of Iran",
+      "headline": "Deaths reported in Ukraine; explosion at school in eastern Afghanistan",
       "body": [
-        "U.S. Central Command said Friday that American forces disabled a commercial ship that tried to get past the blockade of Iranian ports, CBS News and The Hill reported. The command said an aircraft struck the vessel's stern Thursday after repeated warnings, and the crew was not harmed. CBS News also reported that President Trump said victory over Iran will come \"whenever I want it.\"",
-        "Ukrainian President Volodymyr Zelenskyy urged the U.S. to pressure Russia's Vladimir Putin and called Trump's description of Putin as a friend strange, according to PBS NewsHour. Separately, Mexico filed a formal complaint with the U.S. over a Drug Enforcement Administration tip line, which President Claudia Sheinbaum called interference, CBS News and ABC News reported."
+        "At least 10 people were reported killed across Ukraine, according to a CBS News headline; an ABC News headline put the figure at at least nine. Russia said it shot down 1,246 Ukrainian drones overnight, CBS News reported.",
+        "In Afghanistan, an explosion at a school in Kunar province Saturday killed 10 and wounded 110, according to an ABC News headline. In an earlier version of that report, a provincial official said the explosion appeared to have started in a neighboring explosives depot. In Gaza, Doctors Without Borders said an Israeli strike near one of its clinics killed two of its watchmen. The Houthis said an airstrike in Yemen's capital wounded at least 15, PBS NewsHour reported."
       ],
       "sources": [
         {
-          "title": "Iran war updates and blockade action",
+          "title": "Ukraine deaths and Russian drone count",
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
         },
         {
-          "title": "Military account of disabled vessel",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled/"
-        },
-        {
-          "title": "Zelenskyy responds to Trump remark",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-the-u-s-to-pressure-putin-calling-trumps-my-friend-remark-strange"
-        },
-        {
-          "title": "Mexico objects to DEA tip lines",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/"
-        },
-        {
-          "title": "Mexico files complaint with U.S.",
+          "title": "Ukraine casualty report",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649"
+          "url": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462"
+        },
+        {
+          "title": "Afghanistan school explosion",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
+        },
+        {
+          "title": "Gaza and Yemen strikes",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
         }
       ],
-      "updatedAt": "2026-11-28T05:34:54-06:00"
+      "updatedAt": "2026-11-29T05:34:29-06:00"
     },
     "market": {
       "asOf": "2026-11-27",
       "body": [
-        "Markets were closed Saturday; these are Friday's closes from November 27. The S&P 500 rose 1.6%. The Dow rose 1.18%. The Nasdaq rose 2.31%.",
+        "Markets were closed Sunday; these are Friday's closes from November 27. The S&P 500 rose 1.6%. The Dow rose 1.18%. The Nasdaq rose 2.31%.",
         "The 10-year Treasury yield rose 9 basis points to 4.94%. Oil fell 0.72%. Gold rose 3.75%. The US Dollar Index rose 0.33%."
       ],
-      "updatedAt": "2026-11-28T05:34:54-06:00"
+      "updatedAt": "2026-11-29T05:34:29-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 121:1-2",
-    "theme": "comfort"
+    "reference": "Psalm 4:8",
+    "theme": "peace"
   },
   "notes": [
-    "feed: fetched early Friday afternoon, about 16 hours before this run; Axios error (HTTP 403)",
-    "local: Tigers and weather items from headlines only; Daily Memphian listing only",
-    "state: both items single outlet (Chattanooga Times Free Press, voucher story from Nashville Banner)",
-    "federal: PBS outage item is listing only; tariff story single outlet (PBS, AP)",
-    "international: The Hill item is listing only; Zelenskyy single outlet (PBS), listing only",
-    "scripture: storm and war in lead stories, comfort theme"
+    "feed: fetched Saturday late morning, just under 18 hours before this run; Axios error",
+    "local: weather and Summer Avenue items from search headlines only",
+    "state: football item from search headlines only; Etowah and utility items single outlet",
+    "federal: outage, parade items single outlet each; bank item from The Hill listing and CNBC search headline; ACLU item single outlet (PBS, AP)",
+    "international: Ukraine from headlines and listing text; Afghanistan toll from search headline; Gaza and Yemen single outlet (PBS, AP)",
+    "scripture: deaths in lead international stories, peace theme"
   ]
 }
