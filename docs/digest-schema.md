@@ -1,6 +1,6 @@
 # Data schema (v1)
 
-All files are UTF-8 JSON. All timestamps are ISO 8601 with offset (for example `2026-11-23T06:05:00-06:00`). All URLs are `https://`. No HTML in any text field. Text is plain; paragraphs are separate array items.
+All files are UTF-8 JSON. All timestamps are ISO 8601 with offset (for example `2026-11-23T06:05:00-06:00`). All URLs are `https://`. No HTML in any text field. Text is plain; paragraphs (in news sections, topics) are separate array items.
 
 Mock versions of the Action-written files live in `data/` with `"mock": true`. The mock `scripture.json` and `history.json` are never deployed (the publish workflow generates real ones at deploy time); the mock `market.json` is replaced by the first successful `market.yml` commit. In `digest.json`, a section that is not live yet is just `{ "mock": true }`. The page shows "Coming soon." for it. The scheduled task replaces a section with a full object (no `mock` field) when that section goes live.
 
@@ -27,11 +27,13 @@ Mock versions of the Action-written files live in `data/` with `"mock": true`. T
 | Field | Type | Rules |
 |---|---|---|
 | `headline` | string | required, max 90 chars. One line on the biggest story |
-| `body` | string[] | required, 1 to 2 items, each max 700 chars |
+| `body` | string[] | required, 1 to 4 items, each max 700 chars, **total max 1400 chars** across all items. One topic per item: each item covers a single story or subject; unrelated stories go in separate items |
 | `sources` | object[] | required, 1 to 5 items: `{ "title": string, "outlet": string, "url": https URL }` |
 | `quiet` | boolean | optional. `true` on a thin news day (body then says so briefly) |
 | `updatedAt` | timestamp | required |
 | `mock` | boolean | only as `{ "mock": true }` on its own, for a section that is not live yet. A live section never has it |
+
+**Topics.** The page renders each `body` item as its own visually separated topic. The 1400-char total is the same overall length as the old 2 x 700, so a section is broken up, not longer. Every body valid under the old 1-to-2-item rule is still valid, so `schemaVersion` stays 1.
 
 ### Market narrative (`sections.market`)
 

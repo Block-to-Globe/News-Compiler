@@ -155,6 +155,7 @@ test('prompt: keeps the market date, fail-safe, scripture and originality rules'
   assert.match(p, /Facts only, no spin/);
   assert.match(p, /No speculation, even an outlet's/);
   assert.match(p, /Named sources only/);
+  assert.match(p, /one topic per paragraph/);
   assert.match(p, /Never connect the verse to a candidate, party, ruling or vote result/);
   assert.match(p, /last 30 days/);
   assert.match(p, /git fetch --unshallow/);

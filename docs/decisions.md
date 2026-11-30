@@ -47,3 +47,11 @@ Schema stays v1; the only new fields are two optional booleans on scripture-bank
 | `market.yml` opens an issue when the fetch fails, and commits only when something other than `fetchedAt` changed | A silent failure streak was invisible; a commit that only bumps `fetchedAt` is noise and triggers a pointless deploy | Commit every run (rejected: noise); rely on the recap check (rejected: it is skipped when data is old) |
 | 2026-11-29 | The service worker deletes only `btg-*` caches (was: every cache but the current one) | The guitar trainer is now under the same org, so both sites live on `block-to-globe.github.io` and share Cache Storage; the old cleanup would have wiped the guitar app's offline cache on every update |
 | 2026-11-29 | GitHub org renamed from `block-to-globe` to `bluff-workshop`; the site keeps the name Block to Globe. Site is now `bluff-workshop.github.io/News-Compiler/` | One org for all of Connor's projects, so a neutral name. GitHub redirects repo URLs but not Pages addresses, so the old site address stops working |
+
+## D-topics (2026-11-30): one topic per paragraph in news sections
+News `body` goes from 1-2 paragraphs to 1-4, one topic per paragraph, with a 1,400-character total (the same overall length as two full paragraphs). The page sets each topic off with a short rule. The market recap stays at 1-2 paragraphs. Schema stays v1: every body valid before is still valid.
+
+| What | Why | Alternatives considered |
+|---|---|---|
+| Up to 4 topic paragraphs, 1,400 characters in total | Several unrelated stories were packed into one paragraph with "Separately," bridges, which is hard to scan | Keep 2 paragraphs (rejected: the problem); bullets or subheadings inside one string (rejected: no markup in text fields) |
+| Short rule between topics, no cards or boxes | Keeps the plain, words-only look | Per-topic subheadings (rejected: needs a schema object per topic, and the section headline already leads) |

@@ -137,7 +137,8 @@
     var nodes = [h3];
     var note = staleNote(sec.updatedAt);
     if (note) nodes.push(note);
-    sec.body.forEach(function (t) { nodes.push(el('p', null, t)); });
+    // One topic per paragraph: each gets its own visually separated block.
+    sec.body.forEach(function (t) { nodes.push(el('p', 'topic', t)); });
     var src = sourcesEl(sec.sources);
     if (src) nodes.push(src);
     setBlock(root, 'ok', nodes);

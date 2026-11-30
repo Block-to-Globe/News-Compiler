@@ -10,7 +10,7 @@ You own `task/daily-digest-prompt.md`. The scheduled Claude task's own prompt is
 The task's job: one morning run writes Local (Shelby County, TN), State (Tennessee), Federal, International, the Market recap and the Scripture reference. It searches the sources in `config/sources.json`, picks the 2–4 stories that matter most today per news section, and writes the section. There is no evening run.
 
 Standards:
-- 1–2 short paragraphs per section. Lead with what matters most today. Plain language, no jargon.
+- 1–4 short paragraphs per section, one topic per paragraph (1,400 characters in total). Lead with what matters most today. Plain language, no jargon.
 - Strictly neutral: attribute claims ("officials said"), no loaded adjectives, treat all parties and sides the same way, separate fact from allegation.
 - Facts only, no spin: "said" over judging verbs (claimed, insisted, vowed, warned), no characterizations, no motives unless stated and attributed, no framing ("a win for"), no unnamed critics or experts, no speculation even when an outlet wrote it. The full list is in the prompt's "Facts only, no spin" rule, and `scripts/lint-tone.mjs` checks for it.
 - Grounded only in what the task actually read. No invented facts, names, or numbers. If sources conflict, say so. On a thin day, say "quiet day" instead of padding.

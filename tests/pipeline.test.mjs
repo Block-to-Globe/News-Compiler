@@ -36,6 +36,14 @@ test('repo data (sections marked mock) passes validation', () => {
   rmSync(d, { recursive: true });
 });
 
+test('a news section may have up to 4 topic paragraphs', () => {
+  const d = sandbox();
+  edit(d, 'digest.json', (o) => { o.sections.local.body = ['First topic.', 'Second topic.', 'Third topic.', 'Fourth topic.']; });
+  const r = validate(d);
+  assert.equal(r.status, 0, r.stderr);
+  rmSync(d, { recursive: true });
+});
+
 test('full sample digest passes validation', () => {
   const d = sandbox();
   const r = validate(d);
@@ -48,7 +56,9 @@ const bad = [
   ['missing file', (d) => rmSync(join(d, 'data/digest.json')), /file is missing/],
   ['missing section', (d) => edit(d, 'digest.json', (o) => { delete o.sections.federal; }), /sections\.federal is missing/],
   ['headline too long', (d) => edit(d, 'digest.json', (o) => { o.sections.local.headline = 'x'.repeat(91); }), /max 90/],
-  ['three paragraphs', (d) => edit(d, 'digest.json', (o) => { o.sections.state.body = ['a', 'b', 'c']; }), /1 to 2 paragraphs/],
+  ['five paragraphs', (d) => edit(d, 'digest.json', (o) => { o.sections.state.body = ['a', 'b', 'c', 'd', 'e']; }), /1 to 4 paragraphs/],
+  ['news body over 1400 chars in total', (d) => edit(d, 'digest.json', (o) => { o.sections.state.body = ['x'.repeat(500), 'y'.repeat(500), 'z'.repeat(500)]; }), /max 1400/],
+  ['market recap with three paragraphs', (d) => edit(d, 'digest.json', (o) => { o.sections.market.body = ['a', 'b', 'c']; }), /market\.body must be an array of 1 to 2 paragraphs/],
   ['paragraph too long', (d) => edit(d, 'digest.json', (o) => { o.sections.state.body = ['x'.repeat(701)]; }), /max 700/],
   ['empty string', (d) => edit(d, 'digest.json', (o) => { o.sections.federal.body = ['  ']; }), /non-empty string/],
   ['HTML in text', (d) => edit(d, 'digest.json', (o) => { o.sections.federal.headline = '<b>Hi</b>'; }), /no HTML/],
