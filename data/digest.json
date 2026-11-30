@@ -1,151 +1,151 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:34:29-06:00",
+  "generatedAt": "2026-11-30T05:34:51-06:00",
   "sections": {
     "local": {
-      "headline": "Windy, stormy Sunday in the forecast for the Memphis area",
+      "headline": "Sunday winds cut power to more than 20,000 MLGW customers",
       "body": [
-        "An Action News 5 forecast headline calls for wind and scattered storms Sunday, with cooler weather as the week begins. Separately, Action News 5 and FOX13 headlines reported a shooting off Summer Avenue that left a person injured and a person detained.",
-        "Holiday displays are open in Memphis, including Starry Nights at Shelby Farms Park and Holiday Wonders at Memphis Botanic Garden, Action News 5 reported. It said the drive-through Starry Nights show has 500 displays and over a million lights."
+        "Strong winds Sunday left more than 20,000 Memphis Light, Gas and Water customers without power, according to a Daily Memphian headline. An Action News 5 headline said the number was later down to 7,000. A FOX13 headline put it at 6,000 as MLGW worked to restore a downed transmission line near the I-40/I-240 flyover. The counts may have changed since those reports.",
+        "Small businesses and private nonprofits in Shelby and several other counties can apply for low-interest federal disaster loans for economic injury from drought that began Oct. 20, FOX13 reported, citing the U.S. Small Business Administration. The application deadline is July 2, 2027. In college basketball, Dayton beat No. 24 Memphis 78-70 on Sunday, according to an ESPN headline."
       ],
       "sources": [
         {
-          "title": "Sunday storms and wind forecast",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/11/29/windy-sunday-brings-scattered-storms-followed-by-cooler-start-week/"
+          "title": "Sunday wind outages at MLGW",
+          "outlet": "Daily Memphian",
+          "url": "https://dailymemphian.com/article/68987"
         },
         {
-          "title": "Summer Avenue shooting",
+          "title": "MLGW outage count falls",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/11/29/1-critical-1-detained-after-shooting-off-summer-avenue/"
+          "url": "https://www.actionnews5.com/2026/11/29/mlgw-outage-impacts-over-20000-residents/"
         },
         {
-          "title": "Person detained after Summer Avenue shooting",
+          "title": "Transmission line repairs",
           "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/one-critically-injured-one-detained-after-summer-avenue-shooting/article_79da575e-6ee8-43f6-8e03-a0b8fc409cbc.html"
+          "url": "https://www.fox13memphis.com/news/nearly-20-000-mlgw-customers-without-power-sunday-afternoon/article_2d79330d-7109-44b7-88af-e76cf055583b.html"
         },
         {
-          "title": "Holiday light displays around Memphis",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/11/28/millions-lights-letters-santa-where-you-can-deck-halls-all-season-long-memphis/"
+          "title": "SBA drought loans",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/sba-offers-drought-loans-to-shelby-tipton-businesses/article_27cdc6c2-bb19-4245-aea9-d343eb1add70.html"
+        },
+        {
+          "title": "Dayton 78-70 Memphis recap",
+          "outlet": "ESPN",
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401911189"
         }
       ],
-      "updatedAt": "2026-11-29T05:34:29-06:00"
+      "updatedAt": "2026-11-30T05:34:51-06:00"
     },
     "state": {
-      "headline": "Tennessee beats Vanderbilt 26-12",
+      "headline": "Four injured in shooting outside Nashville bar",
       "body": [
-        "Tennessee beat Vanderbilt 26-12 on Saturday, according to headlines from ABC News and University of Tennessee Athletics.",
-        "State officials announced $38.4 million in loans statewide this week, including $491,000 for sewer planning and design in Etowah, the Chattanooga Times Free Press reported. In Nashville, the city's electric utility said it has changed its storm response after a January ice storm left more than 230,000 customers without power, WSMV reported. The utility plans to give an early restoration estimate after major storms."
+        "Four people were injured in a shooting around 2:45 a.m. Sunday in the parking lot of a bar on Lebanon Pike in Nashville, WSMV reported, citing Metro Nashville police. Police said they were working to identify those involved.",
+        "Tennessee students from kindergarten through 12th grade can now enter the 2027 Civics Essay Contest for scholarships, FOX13 reported. Secretary of State Tre Hargett announced the contest, whose theme is \"Made in Tennessee, Meant for America.\" In the NFL, the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday, according to an ESPN headline."
       ],
       "sources": [
         {
-          "title": "Tennessee wins over Vanderbilt",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Sports/wireStory/7-tennessee-beats-vanderbilt-26-12-closing-hosting-138508220"
-        },
-        {
-          "title": "Vols record their 10th win",
-          "outlet": "University of Tennessee Athletics",
-          "url": "https://utsports.com/news/2026/11/28/football-5-vols-secure-10th-win-with-26-12-victory-over-vanderbilt"
-        },
-        {
-          "title": "Etowah sewer loan",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/nov/28/etowah-gets-491000-loan-for-water-infrastructure-projects/"
-        },
-        {
-          "title": "Nashville utility storm changes",
+          "title": "Lebanon Pike shooting",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/11/28/nes-outlines-winter-storm-changes-after-january-ice-storm-left-more-than-230000-without-power/"
+          "url": "https://www.wsmv.com/2026/11/29/4-injured-shooting-outside-nashville-bar-police-say/"
+        },
+        {
+          "title": "Student civics essay contest",
+          "outlet": "FOX13 Memphis",
+          "url": "https://www.fox13memphis.com/news/tennessee-students-can-enter-2027-civics-essay-contest-for-scholarships/article_f403f63a-b291-4aed-895b-52dddf25b3d1.html"
+        },
+        {
+          "title": "Jaguars 37-20 Titans",
+          "outlet": "ESPN",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
         }
       ],
-      "updatedAt": "2026-11-29T05:34:29-06:00"
+      "updatedAt": "2026-11-30T05:34:51-06:00"
     },
     "federal": {
-      "headline": "Power still out for many after Thanksgiving storm",
+      "headline": "Supreme Court to hear assault weapons ban arguments Wednesday",
       "body": [
-        "More than 160,000 households were still without power Saturday morning after the Thanksgiving storm, about a third of them in Pennsylvania, ABC News reported, citing utility data. Macy's Thanksgiving Day Parade was held Saturday in New York after weather forced its first postponement in 100 years, CBS News reported.",
-        "Federal regulators closed Indiana-based United Fidelity Bank on Friday and First Citizens Bank is taking over its assets of nearly $6 billion, The Hill and CNBC reported. Also Friday, a class action backed by the ACLU asked a federal court to block a Justice Department and Homeland Security investigation seeking to identify anonymous online critics of immigration enforcement, PBS NewsHour reported."
+        "The Supreme Court is scheduled to hear oral arguments Wednesday on whether AR-15s and other firearms that some states classify as assault weapons are protected by the Constitution, The Hill reported. PBS NewsHour also reported that the court will decide whether such bans violate the Second Amendment.",
+        "The National Weather Service forecast rain and thunderstorms across the eastern U.S. into Monday, PBS NewsHour reported. Rep. Michael McCaul, R-Texas, said on ABC's \"This Week\" that he would not have intervened, as President Donald Trump did, to get Jensen Huang reinstated as Nvidia's chief executive. McCaul said Huang's alleged actions pose a \"national security risk,\" ABC News reported."
       ],
       "sources": [
         {
-          "title": "Outages after East Coast storm",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
-        },
-        {
-          "title": "Postponed parade held Saturday",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
-        },
-        {
-          "title": "Regulators close Indiana bank",
+          "title": "Arguments on weapons bans",
           "outlet": "The Hill",
-          "url": "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
+          "url": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/"
         },
         {
-          "title": "United Fidelity Bank seized",
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
-        },
-        {
-          "title": "ACLU suit over online critics",
+          "title": "Court takes up weapons bans",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
+          "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+        },
+        {
+          "title": "Holiday travel weather forecast",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas"
+        },
+        {
+          "title": "McCaul on Huang reinstatement",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
         }
       ],
-      "updatedAt": "2026-11-29T05:34:29-06:00"
+      "updatedAt": "2026-11-30T05:34:51-06:00"
     },
     "international": {
-      "headline": "Deaths reported in Ukraine; explosion at school in eastern Afghanistan",
+      "headline": "Sánchez loses Spain's national election to parties on the right",
       "body": [
-        "At least 10 people were reported killed across Ukraine, according to a CBS News headline; an ABC News headline put the figure at at least nine. Russia said it shot down 1,246 Ukrainian drones overnight, CBS News reported.",
-        "In Afghanistan, an explosion at a school in Kunar province Saturday killed 10 and wounded 110, according to an ABC News headline. In an earlier version of that report, a provincial official said the explosion appeared to have started in a neighboring explosives depot. In Gaza, Doctors Without Borders said an Israeli strike near one of its clinics killed two of its watchmen. The Houthis said an airstrike in Yemen's capital wounded at least 15, PBS NewsHour reported."
+        "Parties on the right won Spain's national election Sunday, defeating Prime Minister Pedro Sánchez, according to headlines from PBS NewsHour and CBS News. Sánchez, who leads the Socialist party, has governed for eight years. Concerns over housing affordability dominated the campaign, according to an Associated Press report carried by PBS NewsHour before results came in.",
+        "In Israel, talks between Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot on a unity government ended without agreement, according to PBS NewsHour and ABC News headlines. Pakistan's military said it will send troops to help Saudi Arabia defend against attacks by Yemen's Houthi rebels, ABC News and PBS NewsHour reported."
       ],
       "sources": [
         {
-          "title": "Ukraine deaths and Russian drone count",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
-        },
-        {
-          "title": "Ukraine casualty report",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462"
-        },
-        {
-          "title": "Afghanistan school explosion",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
-        },
-        {
-          "title": "Gaza and Yemen strikes",
+          "title": "Spain election result",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+        },
+        {
+          "title": "Sánchez defeated in Spain",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+        },
+        {
+          "title": "Israeli unity talks",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807"
+        },
+        {
+          "title": "Pakistan troops to Saudi Arabia",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
+        },
+        {
+          "title": "Pakistan deployment announcement",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
         }
       ],
-      "updatedAt": "2026-11-29T05:34:29-06:00"
+      "updatedAt": "2026-11-30T05:34:51-06:00"
     },
     "market": {
       "asOf": "2026-11-27",
       "body": [
-        "Markets were closed Sunday; these are Friday's closes from November 27. The S&P 500 rose 1.6%. The Dow rose 1.18%. The Nasdaq rose 2.31%.",
+        "These are the most recent closes, from Friday, November 27. The S&P 500 rose 1.6%. The Dow rose 1.18%. The Nasdaq rose 2.31%.",
         "The 10-year Treasury yield rose 9 basis points to 4.94%. Oil fell 0.72%. Gold rose 3.75%. The US Dollar Index rose 0.33%."
       ],
-      "updatedAt": "2026-11-29T05:34:29-06:00"
+      "updatedAt": "2026-11-30T05:34:51-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 4:8",
-    "theme": "peace"
+    "reference": "Psalm 86:7",
+    "theme": "prayer"
   },
   "notes": [
-    "feed: fetched Saturday late morning, just under 18 hours before this run; Axios error",
-    "local: weather and Summer Avenue items from search headlines only",
-    "state: football item from search headlines only; Etowah and utility items single outlet",
-    "federal: outage, parade items single outlet each; bank item from The Hill listing and CNBC search headline; ACLU item single outlet (PBS, AP)",
-    "international: Ukraine from headlines and listing text; Afghanistan toll from search headline; Gaza and Yemen single outlet (PBS, AP)",
-    "scripture: deaths in lead international stories, peace theme"
+    "feed: fetched Sunday midday, about 17 hours before this run; Axios error",
+    "local: outage and basketball items from search headlines only; outage counts are from different times Sunday",
+    "state: Titans score from search headline only; shooting and essay contest single outlet each",
+    "federal: The Hill listing text; weather (PBS, AP) and McCaul (ABC) single outlet",
+    "international: Spain result and Israel talks from search headlines; Sánchez tenure and campaign issue from earlier AP report via PBS",
+    "scripture: shooting, war item and election in lead sections, prayer theme"
   ]
 }
