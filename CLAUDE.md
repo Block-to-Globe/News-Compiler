@@ -12,7 +12,7 @@ Full plan: see `docs/architecture.md` and the roadmap in the News Compiler Claud
 2. **Relative paths only.** The site is served from `/News-Compiler/`, so never use a leading `/` in links, scripts, styles or `fetch()` URLs.
 3. **No secrets in the repo or client code.** There is no Anthropic API key and no Scripture API key (the KJV source needs none).
 4. **Numbers and Scripture are never model-typed.** Market numbers come from `market.json`; verse text comes from a public-domain KJV source.
-5. **Neutral, original, short.** News summaries are 1-2 paragraphs in original wording with source links. No article text copied. No editorializing.
+5. **Neutral, original, short.** News summaries are 1-4 short paragraphs, one topic per paragraph, in original wording with source links. No article text copied. No editorializing.
 6. **Graceful degradation.** A missing, stale or malformed data file must only affect its own block on the page.
 7. **No build step, no framework, no analytics, no trackers.** Vanilla HTML/CSS/JS.
 8. **KJV only.** Show the verse with its reference and "KJV", and keep the public-domain note in the footer.

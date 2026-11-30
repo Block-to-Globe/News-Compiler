@@ -53,9 +53,13 @@ function ts(file, path, v) {
   if (!isStr(v) || !ISO_TS.test(v) || Number.isNaN(Date.parse(v))) err(file, `${path} must be an ISO 8601 timestamp with offset`);
 }
 
-function body(file, path, b) {
-  if (!Array.isArray(b) || b.length < 1 || b.length > 2) { err(file, `${path} must be an array of 1 to 2 paragraphs`); return; }
+// News sections: one topic per paragraph, up to 4, same 1400-char total as two full paragraphs.
+// The market recap keeps 1 to 2 paragraphs.
+function body(file, path, b, { maxItems = 2, maxTotal = null } = {}) {
+  if (!Array.isArray(b) || b.length < 1 || b.length > maxItems) { err(file, `${path} must be an array of 1 to ${maxItems} paragraphs`); return; }
   b.forEach((t, i) => text(file, `${path}[${i}]`, t, 700));
+  const total = b.reduce((n, t) => n + (typeof t === 'string' ? t.length : 0), 0);
+  if (maxTotal && total > maxTotal) err(file, `${path} is ${total} chars in total, max ${maxTotal}`);
 }
 
 function sources(file, path, s, { required }) {
@@ -76,7 +80,7 @@ function section(file, key, s) {
   if (!isObj(s)) { err(file, `${p} is missing`); return; }
   if (s.mock === true) return; // placeholder for a section that is not live yet
   text(file, `${p}.headline`, s.headline, 90);
-  body(file, `${p}.body`, s.body);
+  body(file, `${p}.body`, s.body, { maxItems: 4, maxTotal: 1400 });
   sources(file, `${p}.sources`, s.sources, { required: true });
   if (s.quiet !== undefined && typeof s.quiet !== 'boolean') err(file, `${p}.quiet must be a boolean`);
   ts(file, `${p}.updatedAt`, s.updatedAt);

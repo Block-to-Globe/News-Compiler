@@ -50,6 +50,9 @@ a:focus-visible, .skip:focus-visible { outline: 2px solid var(--accent); outline
 .block .where { margin-left: .5rem; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--muted); }
 .block h3 { margin: 0 0 .4rem; font-size: 1.15rem; line-height: 1.35; font-weight: 600; }
 .block p { margin: .6rem 0; }
+/* News topics: each paragraph is its own story, set off by a short rule. */
+.block .topic + .topic { margin-top: 1rem; }
+.block .topic + .topic::before { content: ""; display: block; width: 2.5rem; margin-bottom: 1rem; border-top: 1px solid var(--line); }
 .stale-note { margin: 0 0 .5rem; font-size: .85rem; color: var(--muted); font-style: italic; }
 .asof { margin: 0 0 .25rem; font-size: .85rem; color: var(--muted); }
 
