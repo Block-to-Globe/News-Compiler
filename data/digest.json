@@ -1,151 +1,160 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T05:34:51-06:00",
+  "generatedAt": "2026-12-01T05:35:12-06:00",
   "sections": {
     "local": {
-      "headline": "Sunday winds cut power to more than 20,000 MLGW customers",
+      "headline": "Shelby County certifies Nov. 3 vote as Memphis council faces turnover",
       "body": [
-        "Strong winds Sunday left more than 20,000 Memphis Light, Gas and Water customers without power, according to a Daily Memphian headline. An Action News 5 headline said the number was later down to 7,000. A FOX13 headline put it at 6,000 as MLGW worked to restore a downed transmission line near the I-40/I-240 flyover. The counts may have changed since those reports.",
-        "Small businesses and private nonprofits in Shelby and several other counties can apply for low-interest federal disaster loans for economic injury from drought that began Oct. 20, FOX13 reported, citing the U.S. Small Business Administration. The application deadline is July 2, 2027. In college basketball, Dayton beat No. 24 Memphis 78-70 on Sunday, according to an ESPN headline."
+        "Shelby County has certified its Nov. 3 election, and the Memphis City Council is headed for turnover, according to a Daily Memphian headline.",
+        "The Tennessee Valley Authority has connected Elon Musk's Colossus 2 data center to its power grid, according to headlines from Action News 5 and Data Center Dynamics.",
+        "Germantown is accepting applications to fill an upcoming vacancy on its Board of Mayor and Aldermen, according to a FOX13 headline.",
+        "Memphis police asked residents to watch for package thieves during the holiday season and to bring deliveries inside as soon as possible, Action News 5 reported."
       ],
       "sources": [
         {
-          "title": "Sunday wind outages at MLGW",
+          "title": "Election certification and City Council",
           "outlet": "Daily Memphian",
-          "url": "https://dailymemphian.com/article/68987"
+          "url": "https://dailymemphian.com/section/metroelections/article/68986/major-turnover-looms-for-memphis-city-council"
         },
         {
-          "title": "MLGW outage count falls",
+          "title": "Data center joins TVA grid",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/11/29/mlgw-outage-impacts-over-20000-residents/"
+          "url": "https://www.actionnews5.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/"
         },
         {
-          "title": "Transmission line repairs",
+          "title": "TVA connects Colossus 2",
+          "outlet": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/"
+        },
+        {
+          "title": "Germantown board vacancy",
           "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/nearly-20-000-mlgw-customers-without-power-sunday-afternoon/article_2d79330d-7109-44b7-88af-e76cf055583b.html"
+          "url": "https://www.fox13memphis.com/news/germantown-accepting-applications-to-fill-upcoming-board-of-mayor-and-aldermen-vacancy/article_bed1cab7-3025-4e82-bebd-63f851b02b45.html"
         },
         {
-          "title": "SBA drought loans",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/sba-offers-drought-loans-to-shelby-tipton-businesses/article_27cdc6c2-bb19-4245-aea9-d343eb1add70.html"
-        },
-        {
-          "title": "Dayton 78-70 Memphis recap",
-          "outlet": "ESPN",
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401911189"
+          "title": "Police advice on package theft",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/11/30/mpd-warns-online-shoppers-about-package-thieves-during-holiday-season/"
         }
       ],
-      "updatedAt": "2026-11-30T05:34:51-06:00"
+      "updatedAt": "2026-12-01T05:35:12-06:00"
     },
     "state": {
-      "headline": "Four injured in shooting outside Nashville bar",
+      "headline": "About 4,300 lawfully present immigrants cut from TennCare",
       "body": [
-        "Four people were injured in a shooting around 2:45 a.m. Sunday in the parking lot of a bar on Lebanon Pike in Nashville, WSMV reported, citing Metro Nashville police. Police said they were working to identify those involved.",
-        "Tennessee students from kindergarten through 12th grade can now enter the 2027 Civics Essay Contest for scholarships, FOX13 reported. Secretary of State Tre Hargett announced the contest, whose theme is \"Made in Tennessee, Meant for America.\" In the NFL, the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday, according to an ESPN headline."
+        "About 4,300 immigrants who are lawfully in the United States lost TennCare coverage beginning Oct. 1 under a new federal law, Tennessee Lookout reported, citing a program spokesperson. The affected categories include refugees and asylum seekers.",
+        "Tennessee Comptroller Jason Mumpower said falling lottery ticket sales are among the largest problems facing the state, as the gap between college scholarship spending and lottery revenue widens, Tennessee Lookout reported. \"It's not at all sustainable anymore,\" he said at a Nov. 24 State Funding Board meeting.",
+        "House Majority Leader William Lamberth, R-Portland, has proposed raising the price limit for tax-free clothing in the yearly sales tax holiday from $100 to $170 per item, WSMV reported. The measure is House Bill 23."
       ],
       "sources": [
         {
-          "title": "Lebanon Pike shooting",
+          "title": "TennCare coverage cuts for immigrants",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/11/30/4300-refugees-asylum-seekers-cut-from-tenncare/"
+        },
+        {
+          "title": "Lottery scholarship funding",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/11/30/tennessee-comptroller-warns-of-coming-iceberg-with-lottery-funding-for-college-scholarships-projected-to-drop/"
+        },
+        {
+          "title": "Sales tax holiday proposal",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/11/29/4-injured-shooting-outside-nashville-bar-police-say/"
-        },
-        {
-          "title": "Student civics essay contest",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/tennessee-students-can-enter-2027-civics-essay-contest-for-scholarships/article_f403f63a-b291-4aed-895b-52dddf25b3d1.html"
-        },
-        {
-          "title": "Jaguars 37-20 Titans",
-          "outlet": "ESPN",
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
+          "url": "https://www.wsmv.com/2026/11/30/tennessee-lawmaker-pushing-bigger-savings-during-tax-free-weekend-heres-whats-being-proposed/"
         }
       ],
-      "updatedAt": "2026-11-30T05:34:51-06:00"
+      "updatedAt": "2026-12-01T05:35:12-06:00"
     },
     "federal": {
-      "headline": "Supreme Court to hear assault weapons ban arguments Wednesday",
+      "headline": "Senate Democrats to choose between Schumer and Van Hollen for leader",
       "body": [
-        "The Supreme Court is scheduled to hear oral arguments Wednesday on whether AR-15s and other firearms that some states classify as assault weapons are protected by the Constitution, The Hill reported. PBS NewsHour also reported that the court will decide whether such bans violate the Second Amendment.",
-        "The National Weather Service forecast rain and thunderstorms across the eastern U.S. into Monday, PBS NewsHour reported. Rep. Michael McCaul, R-Texas, said on ABC's \"This Week\" that he would not have intervened, as President Donald Trump did, to get Jensen Huang reinstated as Nvidia's chief executive. McCaul said Huang's alleged actions pose a \"national security risk,\" ABC News reported."
+        "Senate Democrats are scheduled to elect their leaders Tuesday for the new Congress, in which they will hold the majority. Sen. Chris Van Hollen of Maryland is challenging Sen. Chuck Schumer of New York for majority leader, according to CBS News and The Hill.",
+        "Southern California faces a storm Tuesday that could bring flash floods and mudslides along with strong winds and heavy rain, ABC News reported. Los Angeles Mayor Karen Bass urged residents to stay off the roads.",
+        "A federal judge in Kansas on Monday put on hold the execution of Nidal Hasan, who was convicted in the 2009 shooting at Fort Hood, Texas, that killed 13 people, ABC News and CBS News reported. Hasan had been scheduled to die by firing squad Thursday. Hasan has until June 1, 2027, to bring a habeas corpus petition, CBS News reported."
       ],
       "sources": [
         {
-          "title": "Arguments on weapons bans",
+          "title": "Senate Democratic leadership vote",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+        },
+        {
+          "title": "Van Hollen leadership memo",
           "outlet": "The Hill",
-          "url": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/"
+          "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/"
         },
         {
-          "title": "Court takes up weapons bans",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
-        },
-        {
-          "title": "Holiday travel weather forecast",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas"
-        },
-        {
-          "title": "McCaul on Huang reinstatement",
+          "title": "Southern California storm forecast",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
+          "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"
+        },
+        {
+          "title": "Fort Hood execution halted",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
+        },
+        {
+          "title": "Judge pauses Hasan execution",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
         }
       ],
-      "updatedAt": "2026-11-30T05:34:51-06:00"
+      "updatedAt": "2026-12-01T05:35:12-06:00"
     },
     "international": {
-      "headline": "Sánchez loses Spain's national election to parties on the right",
+      "headline": "Israel approves first foreign troops for Gaza",
       "body": [
-        "Parties on the right won Spain's national election Sunday, defeating Prime Minister Pedro Sánchez, according to headlines from PBS NewsHour and CBS News. Sánchez, who leads the Socialist party, has governed for eight years. Concerns over housing affordability dominated the campaign, according to an Associated Press report carried by PBS NewsHour before results came in.",
-        "In Israel, talks between Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot on a unity government ended without agreement, according to PBS NewsHour and ABC News headlines. Pakistan's military said it will send troops to help Saudi Arabia defend against attacks by Yemen's Houthi rebels, ABC News and PBS NewsHour reported."
+        "Israel has approved the entry of a first group of foreign troops into Gaza, with a mission limited to disarming Hamas, according to UN News and The Hill. UN News said that strikes are ongoing, that limits on aid are still in place and that over a million people will spend the winter in tents.",
+        "Deaths from the Ebola outbreak in the Democratic Republic of the Congo have passed 6,000, according to UN News and PBS NewsHour.",
+        "The nuclear weapons ban treaty's first review conference began Monday in New York, UN News reported. The meeting runs until Dec. 4. Secretary-General António Guterres said nuclear risks are rising and urged countries that have not ratified the treaty to do so."
       ],
       "sources": [
         {
-          "title": "Spain election result",
+          "title": "First foreign troops cleared for Gaza",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168899"
+        },
+        {
+          "title": "Israel approves peacekeeper pilot",
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/"
+        },
+        {
+          "title": "Ebola deaths and other world items",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168905"
+        },
+        {
+          "title": "Ebola toll in Congo",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+          "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response"
         },
         {
-          "title": "Sánchez defeated in Spain",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
-          "title": "Israeli unity talks",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807"
-        },
-        {
-          "title": "Pakistan troops to Saudi Arabia",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
-        },
-        {
-          "title": "Pakistan deployment announcement",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
+          "title": "Nuclear ban treaty review opens",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168903"
         }
       ],
-      "updatedAt": "2026-11-30T05:34:51-06:00"
+      "updatedAt": "2026-12-01T05:35:12-06:00"
     },
     "market": {
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "body": [
-        "These are the most recent closes, from Friday, November 27. The S&P 500 rose 1.6%. The Dow rose 1.18%. The Nasdaq rose 2.31%.",
-        "The 10-year Treasury yield rose 9 basis points to 4.94%. Oil fell 0.72%. Gold rose 3.75%. The US Dollar Index rose 0.33%."
+        "These are the most recent closes, from Monday, November 30. The S&P 500 rose 0.65%. The Dow rose 0.1%. The Nasdaq rose 1.45%.",
+        "The 10-year Treasury yield fell 1 basis point to 4.92%. Oil fell 0.82%. Gold rose 0.72%. The US Dollar Index rose 0.37%."
       ],
-      "updatedAt": "2026-11-30T05:34:51-06:00"
+      "updatedAt": "2026-12-01T05:35:12-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 86:7",
-    "theme": "prayer"
+    "reference": "2 Corinthians 1:3-4",
+    "theme": "comfort"
   },
   "notes": [
-    "feed: fetched Sunday midday, about 17 hours before this run; Axios error",
-    "local: outage and basketball items from search headlines only; outage counts are from different times Sunday",
-    "state: Titans score from search headline only; shooting and essay contest single outlet each",
-    "federal: The Hill listing text; weather (PBS, AP) and McCaul (ABC) single outlet",
-    "international: Spain result and Israel talks from search headlines; Sánchez tenure and campaign issue from earlier AP report via PBS",
-    "scripture: shooting, war item and election in lead sections, prayer theme"
+    "local: certification, TVA data center and Germantown vacancy from headlines only; package theft advice single outlet",
+    "state: TennCare, lottery (Lookout) and tax holiday (WSMV) single outlet each",
+    "federal: Senate vote from feed listing text; storm single outlet (ABC)",
+    "international: Ebola from headlines plus UN brief; The Hill Gaza item listing text; nuclear treaty review single source (UN News)",
+    "scripture: deaths and Gaza in lead sections, comfort theme"
   ]
 }
