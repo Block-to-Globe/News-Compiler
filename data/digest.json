@@ -1,162 +1,146 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:34:52-06:00",
+  "generatedAt": "2026-12-03T05:34:00-06:00",
   "sections": {
     "local": {
-      "headline": "Off-duty Memphis officer charged in fatal bicycle hit-and-run",
+      "headline": "Kettle explosion at county correctional facility injures 16",
       "body": [
-        "An off-duty Memphis police officer was arrested and charged after a crash on Third Street on Monday morning that left a bicyclist dead, the Memphis Police Department confirmed Tuesday, FOX13 reported. Court documents say the driver hit the rear tire of the bicycle and left. The documents also say he said his car hit a pothole and he did not know he had struck the cyclist. Action News 5 reported that the department relieved the officer of duty.",
-        "More than 23,000 participants are set to run in the 25th St. Jude Memphis Marathon on Saturday, FOX13 reported. FOX13's forecast calls for dry conditions for much of the race, with another storm system expected to reach the Mid-South by Saturday night.",
-        "The Memphis Art Museum opens this weekend with free admission for Shelby County residents, according to a FOX13 headline.",
-        "The Shelby County District Attorney's Office held its 16th annual Season of Remembrance on Tuesday evening at First Baptist Church on Broad Avenue to honor people lost to violence, Action News 5 reported. District Attorney Steve Mulroy said the holidays are especially hard for people who have lost a loved one to violence."
+        "A kettle exploded Wednesday in a kitchen at a Shelby County correctional facility, injuring 16 people, including inmates and staff. Action News 5 reported that the Sheriff's Office confirmed the number of injured. An Associated Press headline carried by U.S. News also reported the injuries.",
+        "A hotel in southeast Memphis has been shut down again as a public nuisance, according to an Action News 5 headline.",
+        "Beale Street's New Year's Eve celebration will be featured on CNN's broadcast, according to an Action News 5 headline."
       ],
       "sources": [
         {
-          "title": "Off-duty officer charged after cyclist crash",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/off-duty-mpd-officer-relieved-of-duty-charged-in-fatal-cyclist-hit-and-run-mpd/article_5c83d674-7df8-4275-ad6e-d14d067d5d9c.html"
-        },
-        {
-          "title": "Officer relieved of duty after arrest",
+          "title": "Injuries in county facility kitchen explosion",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/01/mpd-officer-arrested-after-fatal-off-duty-crash/"
+          "url": "https://www.actionnews5.com/2026/12/02/scso-confirms-16-injured-kitchen-explosion-shelby-county-penal-farm/"
         },
         {
-          "title": "Weather outlook for the marathon",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/running-the-st-jude-marathon-what-to-know-about-the-weather-and-your-health/article_fb036cb6-03c6-4847-82d0-a5f1992db040.html"
+          "title": "Kettle explosion injures inmates and staff",
+          "outlet": "U.S. News (AP)",
+          "url": "https://www.usnews.com/news/best-states/tennessee/articles/2026-12-02/a-kettle-explosion-at-a-tennessee-jails-kitchen-injures-16-including-inmates-and-staff"
         },
         {
-          "title": "Art museum opening weekend",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/memphis-museum-of-art-opens-this-weekend-with-free-admission-for-shelby-county-residents/article_4c2ff4c2-0c3f-4205-8adb-b00ffeba939f.html"
-        },
-        {
-          "title": "District Attorney's remembrance event",
+          "title": "Southeast Memphis hotel closure",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/01/16th-annual-season-remembrance-honor-those-lost-violence/"
+          "url": "https://www.actionnews5.com/2026/12/02/southeast-memphis-hotel-shut-down-again-over-public-nuisance/"
+        },
+        {
+          "title": "Beale Street on New Year's Eve broadcast",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/02/beale-street-celebration-be-featured-cnns-new-years-eve-broadcast/"
         }
       ],
-      "updatedAt": "2026-12-02T05:34:52-06:00"
+      "updatedAt": "2026-12-03T05:34:00-06:00"
     },
     "state": {
-      "headline": "Tennessee agrees to move Christa Pike from infirmary, her lawyers say",
+      "headline": "Two rounds of soaking rain forecast for Middle Tennessee",
       "body": [
-        "Attorneys for Christa Pike said Tuesday that Tennessee officials agreed to move her out of a prison infirmary in Nashville to an area where she can interact with other incarcerated women, the Associated Press reported in the Chattanooga Times Free Press. Pike was sentenced to death for a 1995 murder, and the state attempted to execute her in September. FOX13 reported that her attorneys said she was being kept in isolation.",
-        "Gov.-elect Marsha Blackburn has asked every Tennessee state department to prepare a budget request with 5% cuts, according to the Chattanooga Times Free Press listing.",
-        "State Rep. Jason Zachary, R-Knoxville, filed House Bill 12, which would cap increases in local property taxes, Tennessee Lookout reported. Zachary said in a release that the aim is to give property owners more tax stability. Lawmakers will take up the measure in early 2027.",
-        "A Davidson County chancellor on Monday issued a temporary injunction barring the Tennessee Department of Health from demanding proof of citizenship or legal immigration status from patients in the federally funded Ryan White HIV/AIDS program, Tennessee Lookout reported. Chancellor I'Ashea Myles ruled that the department likely exceeded its authority and violated federal law."
+        "Middle Tennessee's forecast calls for two rounds of soaking rain in early December, WSMV reported. A separate WSMV headline said the weekend rain will ease the area's drought.",
+        "Tennessee lawmakers are preparing to debate roads, school vouchers and executions, according to a WIVK headline."
       ],
       "sources": [
         {
-          "title": "Pike to move from prison infirmary",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/dec/01/christa-pikes-attorneys-say-tennessee-will-move-her-from-prison-infirmary-after-failed-execution/"
+          "title": "Rain forecast for Middle Tennessee",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/02/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee-early-december/"
         },
         {
-          "title": "Pike's attorneys on isolation",
-          "outlet": "FOX13 Memphis",
-          "url": "https://www.fox13memphis.com/news/christa-pikes-attorneys-say-she-is-being-kept-in-isolation-after-tennessee-failed-to-execute/article_59f1728e-43e9-47b1-827b-2b66f345c6ff.html"
+          "title": "Weekend rain and drought",
+          "outlet": "WSMV",
+          "url": "https://www.wsmv.com/2026/12/02/soaking-weekend-rain-will-ease-middle-tennessees-drought/"
         },
         {
-          "title": "Blackburn budget request to departments",
-          "outlet": "Chattanooga Times Free Press",
-          "url": "https://www.timesfreepress.com/news/2026/dec/01/blackburn-asks-state-departments-for-5-cuts-as-she-plans-to-doge-tennessees-budget/"
-        },
-        {
-          "title": "Property tax increase cap bill",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/01/tennessee-republican-pushes-property-tax-increase-cap/"
-        },
-        {
-          "title": "Injunction in HIV program case",
-          "outlet": "Tennessee Lookout",
-          "url": "https://tennesseelookout.com/2026/12/01/judge-blocks-immigration-checks-in-tennessee-hiv-program/"
+          "title": "Topics ahead for state lawmakers",
+          "outlet": "WIVK",
+          "url": "https://www.wivk.com/2026/12/02/66295/"
         }
       ],
-      "updatedAt": "2026-12-02T05:34:52-06:00"
+      "updatedAt": "2026-12-03T05:34:00-06:00"
     },
     "federal": {
-      "headline": "Schumer elected Senate Democratic leader; Congress passes permitting bill",
+      "headline": "Supreme Court hears arguments on AR-15 rifle bans",
       "body": [
-        "Senate Democrats elected Sen. Chuck Schumer of New York as majority leader for the new Congress in a closed-door vote Tuesday, The Hill reported. Schumer received 38 votes and Sen. Chris Van Hollen of Maryland received 12. CBS News also reported that Schumer won the leadership vote.",
-        "The White House said Congress passed the Bipartisan American Affordability and Jobs Act of 2026 and sent it to President Donald Trump. The bill changes federal permitting rules. The Hill reported that the House passed a permitting bill Tuesday.",
-        "The House passed the Epstein Files Transparency Act II on Tuesday by a vote of 419 to 4, ABC News reported. The bill would let state attorneys general, Epstein survivors and members of Congress sue the U.S. attorney general in federal court over records allegedly withheld or redacted unlawfully, and it would compel the release of more Epstein-related files. PBS NewsHour also reported the House vote."
+        "The Supreme Court heard arguments Wednesday in a Second Amendment challenge to bans on AR-15-style rifles, ABC News and Axios reported.",
+        "A storm brought flooding and mudslides to Southern California, ABC News and PBS NewsHour reported. CBS News reported that Gov. Gavin Newsom issued a state of emergency to clear storm debris in Los Angeles and Ventura counties.",
+        "President Donald Trump is set to sign the energy permitting bill on Thursday, a White House official said, according to a headline carried by Yahoo News."
       ],
       "sources": [
         {
-          "title": "Senate Democrats' leadership vote and House permitting vote",
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
-        },
-        {
-          "title": "Schumer wins Senate leadership vote",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
-        },
-        {
-          "title": "Congress sends permitting bill to the President",
-          "outlet": "White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
-        },
-        {
-          "title": "House vote on Epstein records bill",
+          "title": "Arguments on AR-15 bans",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
         },
         {
-          "title": "House passes Epstein records bill",
+          "title": "Supreme Court weighs rifle bans",
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments"
+        },
+        {
+          "title": "Southern California flooding and mudslides",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records"
+          "url": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding"
+        },
+        {
+          "title": "State of emergency for storm debris",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/losangeles/news/newsom-state-of-emergency-la-ventura-storm/"
+        },
+        {
+          "title": "Permitting bill signing expected",
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-sign-energy-permitting-bill-152501520.html"
         }
       ],
-      "updatedAt": "2026-12-02T05:34:52-06:00"
+      "updatedAt": "2026-12-03T05:34:00-06:00"
     },
     "international": {
-      "headline": "Guterres condemns attacks on West Bank churches",
+      "headline": "More than 100 believed dead in West Africa sea tragedy",
       "body": [
-        "UN Secretary-General António Guterres condemned attacks on churches in the West Bank, UN News reported. PBS NewsHour reported that Israeli settlers firebombed multiple churches there.",
-        "PBS NewsHour reported that the leader of Israel's opposition said he and his bloc are ready to form the country's next government.",
-        "The International Organization for Migration said roughly 1.5 million people are internally displaced in Haiti, the highest number it has recorded, UN News reported. The agency also said more than 283,000 Haitians were forcibly returned from neighboring countries this year."
+        "More than 100 people are believed to have died in a new sea tragedy off West Africa, UN News reported.",
+        "UN Secretary-General António Guterres called for immediate action to save lives in the Horn of Africa, saying that \"famine is never inevitable,\" UN News reported.",
+        "Renewed war in Yemen is driving record hunger and mass displacement, UN News reported in its Security Council coverage."
       ],
       "sources": [
         {
-          "title": "Guterres on West Bank church attacks",
+          "title": "Deaths at sea off West Africa",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168914"
+          "url": "https://news.un.org/en/story/2026/12/1168916"
         },
         {
-          "title": "Israeli opposition bloc and West Bank attacks",
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government"
+          "title": "Guterres on famine in the Horn of Africa",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168919"
         },
         {
-          "title": "Haiti displacement figures",
+          "title": "Security Council on Yemen",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168907"
+          "url": "https://news.un.org/en/story/2026/12/1168917"
         }
       ],
-      "updatedAt": "2026-12-02T05:34:52-06:00"
+      "updatedAt": "2026-12-03T05:34:00-06:00"
     },
     "market": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "body": [
-        "These are the most recent closes, from Monday, November 30. The S&P 500 rose 0.65%. The Dow rose 0.1%. The Nasdaq rose 1.45%.",
-        "The 10-year Treasury yield fell 1 basis point to 4.92%. Oil fell 0.82%. Gold rose 0.72%. The US Dollar Index rose 0.37%."
+        "These are the most recent closes, from Tuesday, December 1. The S&P 500 rose 0.81%. The Dow rose 0.22%. The Nasdaq rose 1.31%.",
+        "The 10-year Treasury yield rose 13 basis points to 5.05%. Oil rose 4.87%. Gold fell 1.04%. The US Dollar Index rose 0.32%."
       ],
-      "updatedAt": "2026-12-02T05:34:52-06:00"
+      "updatedAt": "2026-12-03T05:34:00-06:00"
     }
   },
   "scripture": {
-    "reference": "Colossians 3:15",
-    "theme": "peace"
+    "reference": "Matthew 11:28",
+    "theme": "comfort"
   },
   "notes": [
-    "local: school/county items thin; museum opening from headline only; remembrance event and marathon forecast single outlet; Horn Lake data center story skipped (Mississippi)",
-    "state: Blackburn budget item from Times Free Press listing text only; property tax bill and HIV program ruling single outlet (Tennessee Lookout)",
-    "federal: permitting bill from White House release plus The Hill listing; Axios feed status error",
-    "international: West Bank church attacks from UN News headline plus PBS listing text; Israeli opposition item single source (PBS); Haiti single source (UN News)",
-    "market: latest close is Monday Nov 30; recap says so in its first sentence",
-    "scripture: deaths and Middle East in lead stories, peace theme"
+    "feed: prefetch missing or stale, used search only",
+    "all news sections: written from search headlines only, no article text read",
+    "local: hotel closure and Beale Street items single source headline; marathon skipped (no clearly dated new item)",
+    "state: both items WSMV or WIVK headlines only; Pike move skipped as already covered",
+    "federal: permitting signing single source (Yahoo News headline)",
+    "international: all three single source (UN News headlines)",
+    "market: latest close in market.json is Tuesday Dec 1; Dec 2 close not present",
+    "scripture: deaths in lead stories, comfort theme"
   ]
 }
