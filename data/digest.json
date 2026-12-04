@@ -1,146 +1,123 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:34:00-06:00",
+  "generatedAt": "2026-12-04T05:33:32-06:00",
   "sections": {
     "local": {
-      "headline": "Kettle explosion at county correctional facility injures 16",
+      "headline": "Judge keeps pause on Memphis-Shelby County Schools oversight board",
       "body": [
-        "A kettle exploded Wednesday in a kitchen at a Shelby County correctional facility, injuring 16 people, including inmates and staff. Action News 5 reported that the Sheriff's Office confirmed the number of injured. An Associated Press headline carried by U.S. News also reported the injuries.",
-        "A hotel in southeast Memphis has been shut down again as a public nuisance, according to an Action News 5 headline.",
-        "Beale Street's New Year's Eve celebration will be featured on CNN's broadcast, according to an Action News 5 headline."
+        "A judge has kept the pause on the Memphis-Shelby County Schools oversight board in place and set the next hearing for Dec. 29, according to an Action News 5 headline.",
+        "All but one of the people injured in the explosion at the Shelby County Penal Farm have been released from the hospital, according to a headline carried by Yahoo News.",
+        "St. Jude Memphis Marathon events are getting underway, according to an Action News 5 headline."
       ],
       "sources": [
         {
-          "title": "Injuries in county facility kitchen explosion",
+          "title": "Pause on schools oversight board continues",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/02/scso-confirms-16-injured-kitchen-explosion-shelby-county-penal-farm/"
+          "url": "https://www.actionnews5.com/2026/12/03/judge-keeps-pause-mscs-oversight-board-place-next-hearing-set-dec-29/"
         },
         {
-          "title": "Kettle explosion injures inmates and staff",
-          "outlet": "U.S. News (AP)",
-          "url": "https://www.usnews.com/news/best-states/tennessee/articles/2026-12-02/a-kettle-explosion-at-a-tennessee-jails-kitchen-injures-16-including-inmates-and-staff"
+          "title": "Hospital releases after Penal Farm explosion",
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/articles/one-person-injured-penal-farm-210445950.html"
         },
         {
-          "title": "Southeast Memphis hotel closure",
+          "title": "St. Jude Marathon events begin",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/02/southeast-memphis-hotel-shut-down-again-over-public-nuisance/"
-        },
-        {
-          "title": "Beale Street on New Year's Eve broadcast",
-          "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/02/beale-street-celebration-be-featured-cnns-new-years-eve-broadcast/"
+          "url": "https://www.actionnews5.com/2026/12/03/st-jude-memphis-marathon-events-are-off-races/"
         }
       ],
-      "updatedAt": "2026-12-03T05:34:00-06:00"
+      "updatedAt": "2026-12-04T05:33:32-06:00"
     },
     "state": {
-      "headline": "Two rounds of soaking rain forecast for Middle Tennessee",
+      "headline": "Nashville forecast shows possible severe weather Friday and Sunday",
       "body": [
-        "Middle Tennessee's forecast calls for two rounds of soaking rain in early December, WSMV reported. A separate WSMV headline said the weekend rain will ease the area's drought.",
-        "Tennessee lawmakers are preparing to debate roads, school vouchers and executions, according to a WIVK headline."
+        "Nashville's forecast shows potential severe weather on Friday and Sunday, according to a WSMV headline.",
+        "An audit found that the Nashville Office of Homeless Services lacked financial oversight, according to a WSMV headline."
       ],
       "sources": [
         {
-          "title": "Rain forecast for Middle Tennessee",
+          "title": "Nashville weekend weather forecast",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/02/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee-early-december/"
+          "url": "https://www.wsmv.com/2026/12/04/soaking-downpours-wind-expected-twice-three-days/"
         },
         {
-          "title": "Weekend rain and drought",
+          "title": "Audit of Nashville homeless services office",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/02/soaking-weekend-rain-will-ease-middle-tennessees-drought/"
-        },
-        {
-          "title": "Topics ahead for state lawmakers",
-          "outlet": "WIVK",
-          "url": "https://www.wivk.com/2026/12/02/66295/"
+          "url": "https://www.wsmv.com/2026/12/03/nashville-office-homeless-services-office-lacked-financial-oversight-audit-finds/"
         }
       ],
-      "updatedAt": "2026-12-03T05:34:00-06:00"
+      "updatedAt": "2026-12-04T05:33:32-06:00"
     },
     "federal": {
-      "headline": "Supreme Court hears arguments on AR-15 rifle bans",
+      "headline": "President Trump signs energy permitting bill",
       "body": [
-        "The Supreme Court heard arguments Wednesday in a Second Amendment challenge to bans on AR-15-style rifles, ABC News and Axios reported.",
-        "A storm brought flooding and mudslides to Southern California, ABC News and PBS NewsHour reported. CBS News reported that Gov. Gavin Newsom issued a state of emergency to clear storm debris in Los Angeles and Ventura counties.",
-        "President Donald Trump is set to sign the energy permitting bill on Thursday, a White House official said, according to a headline carried by Yahoo News."
+        "President Donald Trump signed a bill to speed up permitting for energy projects on Thursday, ABC News and PBS NewsHour reported.",
+        "U.S. unemployment claims fell to 181,000, the lowest since 1969, according to an ABC News headline."
       ],
       "sources": [
         {
-          "title": "Arguments on AR-15 bans",
+          "title": "Signing of permitting bill",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
+          "url": "https://abcnews.com/Business/wireStory/trump-sign-bill-speed-permitting-energy-projects-promising-138627679"
         },
         {
-          "title": "Supreme Court weighs rifle bans",
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments"
-        },
-        {
-          "title": "Southern California flooding and mudslides",
+          "title": "Video of permitting bill signing",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding"
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
         },
         {
-          "title": "State of emergency for storm debris",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/losangeles/news/newsom-state-of-emergency-la-ventura-storm/"
-        },
-        {
-          "title": "Permitting bill signing expected",
-          "outlet": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-sign-energy-permitting-bill-152501520.html"
+          "title": "Weekly unemployment claims",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
         }
       ],
-      "updatedAt": "2026-12-03T05:34:00-06:00"
+      "updatedAt": "2026-12-04T05:33:32-06:00"
     },
     "international": {
-      "headline": "More than 100 believed dead in West Africa sea tragedy",
+      "headline": "UN says current El Niño is the strongest on record",
       "body": [
-        "More than 100 people are believed to have died in a new sea tragedy off West Africa, UN News reported.",
-        "UN Secretary-General António Guterres called for immediate action to save lives in the Horn of Africa, saying that \"famine is never inevitable,\" UN News reported.",
-        "Renewed war in Yemen is driving record hunger and mass displacement, UN News reported in its Security Council coverage."
+        "The current El Niño warming pattern is the strongest ever recorded, the United Nations said, according to headlines from Phys.org and the South China Morning Post. The Post's headline said it is expected to persist well into next year.",
+        "The UN Security Council took up the protection of seafarers caught in armed conflict, UN News reported."
       ],
       "sources": [
         {
-          "title": "Deaths at sea off West Africa",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168916"
+          "title": "UN on the El Niño record",
+          "outlet": "Phys.org",
+          "url": "https://phys.org/news/2026-12-el-nio-strongest.html"
         },
         {
-          "title": "Guterres on famine in the Horn of Africa",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168919"
+          "title": "How long El Niño may last, per UN",
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year"
         },
         {
-          "title": "Security Council on Yemen",
+          "title": "Security Council on seafarer protection",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168917"
+          "url": "https://news.un.org/en/story/2026/12/1168924"
         }
       ],
-      "updatedAt": "2026-12-03T05:34:00-06:00"
+      "updatedAt": "2026-12-04T05:33:32-06:00"
     },
     "market": {
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-03",
       "body": [
-        "These are the most recent closes, from Tuesday, December 1. The S&P 500 rose 0.81%. The Dow rose 0.22%. The Nasdaq rose 1.31%.",
-        "The 10-year Treasury yield rose 13 basis points to 5.05%. Oil rose 4.87%. Gold fell 1.04%. The US Dollar Index rose 0.32%."
+        "These are the most recent closes, from Thursday, December 3. The S&P 500 rose 0.06%. The Dow fell 0.2%. The Nasdaq rose 0.34%.",
+        "The 10-year Treasury yield was unchanged at 5.08%. Oil fell 3.02%. Gold rose 2.48%. The US Dollar Index rose 0.19%."
       ],
-      "updatedAt": "2026-12-03T05:34:00-06:00"
+      "updatedAt": "2026-12-04T05:33:32-06:00"
     }
   },
   "scripture": {
-    "reference": "Matthew 11:28",
-    "theme": "comfort"
+    "reference": "Psalm 5:3",
+    "theme": "prayer"
   },
   "notes": [
     "feed: prefetch missing or stale, used search only",
     "all news sections: written from search headlines only, no article text read",
-    "local: hotel closure and Beale Street items single source headline; marathon skipped (no clearly dated new item)",
-    "state: both items WSMV or WIVK headlines only; Pike move skipped as already covered",
-    "federal: permitting signing single source (Yahoo News headline)",
-    "international: all three single source (UN News headlines)",
-    "market: latest close in market.json is Tuesday Dec 1; Dec 2 close not present",
-    "scripture: deaths in lead stories, comfort theme"
+    "local: all three items single source headline",
+    "state: both items single source WSMV headlines",
+    "federal: unemployment claims single source (ABC News headline); appeals court ballroom ruling skipped, date could not be confirmed",
+    "international: El Nino from Phys.org and SCMP headlines; Security Council item single source (UN News headline)",
+    "scripture: prayer theme; politics and courts in lead stories, injury follow-up in local"
   ]
 }
