@@ -1,123 +1,134 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:33:32-06:00",
+  "generatedAt": "2026-12-05T05:33:31-06:00",
   "sections": {
     "local": {
-      "headline": "Judge keeps pause on Memphis-Shelby County Schools oversight board",
+      "headline": "Penal Farm kitchen explosion ruled accidental",
       "body": [
-        "A judge has kept the pause on the Memphis-Shelby County Schools oversight board in place and set the next hearing for Dec. 29, according to an Action News 5 headline.",
-        "All but one of the people injured in the explosion at the Shelby County Penal Farm have been released from the hospital, according to a headline carried by Yahoo News.",
-        "St. Jude Memphis Marathon events are getting underway, according to an Action News 5 headline."
+        "Investigators determined that Wednesday's kitchen explosion at the Shelby County Penal Farm was an accident, Action News 5 reported. Officials said a cooking kettle malfunctioned while in use and exploded. Sixteen people were reportedly injured, and damage is estimated at about $100,000.",
+        "Heavy rain and breezy south winds are in the forecast for Sunday, according to Action News 5, which issued a First Alert Weather Day. A few storms could become severe, with damaging winds and a brief tornado the main concerns.",
+        "The state comptroller told Memphis Light, Gas and Water it needs to cut costs, raise rates or both, according to an Action News 5 headline."
       ],
       "sources": [
         {
-          "title": "Pause on schools oversight board continues",
+          "title": "Cause of Penal Farm kitchen explosion",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/03/judge-keeps-pause-mscs-oversight-board-place-next-hearing-set-dec-29/"
+          "url": "https://www.actionnews5.com/2026/12/04/kitchen-explosion-that-wounded-16-penal-farm-deemed-accidental/"
         },
         {
-          "title": "Hospital releases after Penal Farm explosion",
-          "outlet": "Yahoo News",
-          "url": "https://www.yahoo.com/news/articles/one-person-injured-penal-farm-210445950.html"
+          "title": "Sunday storm forecast",
+          "outlet": "Action News 5 (WMC)",
+          "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/"
         },
         {
-          "title": "St. Jude Marathon events begin",
+          "title": "Comptroller message to MLGW",
           "outlet": "Action News 5 (WMC)",
-          "url": "https://www.actionnews5.com/2026/12/03/st-jude-memphis-marathon-events-are-off-races/"
+          "url": "https://www.actionnews5.com/2026/12/04/state-comptroller-tells-mlgw-it-needs-cut-costs-increase-rates-or-both/"
         }
       ],
-      "updatedAt": "2026-12-04T05:33:32-06:00"
+      "updatedAt": "2026-12-05T05:33:31-06:00"
     },
     "state": {
-      "headline": "Nashville forecast shows possible severe weather Friday and Sunday",
+      "headline": "Nashville homeless services director resigns after audit",
       "body": [
-        "Nashville's forecast shows potential severe weather on Friday and Sunday, according to a WSMV headline.",
-        "An audit found that the Nashville Office of Homeless Services lacked financial oversight, according to a WSMV headline."
+        "April Calvin, director of the Nashville Office of Homeless Services, resigned Friday, days after an audit found problems with purchasing, invoice reviews and recordkeeping, WSMV reported. Auditors found 293 invoices totaling about $3.29 million that were paid without expected purchase orders. The office accepted the audit's recommendations.",
+        "Tennessee is one of three finalists negotiating with the U.S. Department of Energy on a Nuclear Lifecycle Campus agreement, according to Tennessee Lookout. Several Tennessee mayors and the Southern Environmental Law Center sent a letter about the possibility that the state could be used for nuclear waste disposal, the outlet reported."
       ],
       "sources": [
         {
-          "title": "Nashville weekend weather forecast",
+          "title": "Homeless services director resigns",
           "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/04/soaking-downpours-wind-expected-twice-three-days/"
+          "url": "https://www.wsmv.com/2026/12/04/nashville-homeless-services-director-resigns-after-audit-finds-financial-oversight-problems/"
         },
         {
-          "title": "Audit of Nashville homeless services office",
-          "outlet": "WSMV",
-          "url": "https://www.wsmv.com/2026/12/03/nashville-office-homeless-services-office-lacked-financial-oversight-audit-finds/"
+          "title": "Nuclear campus negotiations",
+          "outlet": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/04/tennessee-is-one-of-three-states-negotiating-with-us-department-of-energy-on-nuclear-campus-and-waste-agreement/"
         }
       ],
-      "updatedAt": "2026-12-04T05:33:32-06:00"
+      "updatedAt": "2026-12-05T05:33:31-06:00"
     },
     "federal": {
-      "headline": "President Trump signs energy permitting bill",
+      "headline": "U.S. lost 6,000 jobs in November, report shows",
       "body": [
-        "President Donald Trump signed a bill to speed up permitting for energy projects on Thursday, ABC News and PBS NewsHour reported.",
-        "U.S. unemployment claims fell to 181,000, the lowest since 1969, according to an ABC News headline."
+        "U.S. employers cut 6,000 jobs in November, according to Labor Department data reported Friday by ABC News and PBS NewsHour. The unemployment rate went from 4.1% to 4%, ABC News reported. Revisions removed a combined 78,000 jobs from the September and October totals.",
+        "U.S. District Judge Chris Cooper ruled Friday that the Kennedy Center's board can close its main building for two years of renovations, CBS News and ABC News reported. CBS News reported that a provision barring the board from adding President Donald Trump's name to the building remains in place.",
+        "U.S. District Judge Tanya Chutkan blocked Trump's proposed memorial arch with a preliminary injunction late Thursday, following a similar order last month from another federal judge, according to an AP story carried by PBS NewsHour."
       ],
       "sources": [
         {
-          "title": "Signing of permitting bill",
+          "title": "November jobs report",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/Business/wireStory/trump-sign-bill-speed-permitting-energy-projects-promising-138627679"
+          "url": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
         },
         {
-          "title": "Video of permitting bill signing",
+          "title": "November hiring figures",
           "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
+          "url": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak"
         },
         {
-          "title": "Weekly unemployment claims",
+          "title": "Kennedy Center closure ruling",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+        },
+        {
+          "title": "Judge allows Kennedy Center renovation",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499"
+          "url": "https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828"
+        },
+        {
+          "title": "Order on proposed memorial arch",
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
         }
       ],
-      "updatedAt": "2026-12-04T05:33:32-06:00"
+      "updatedAt": "2026-12-05T05:33:31-06:00"
     },
     "international": {
-      "headline": "UN says current El Niño is the strongest on record",
+      "headline": "WHO reports rise in suspected meningitis cases in Gaza",
       "body": [
-        "The current El Niño warming pattern is the strongest ever recorded, the United Nations said, according to headlines from Phys.org and the South China Morning Post. The Post's headline said it is expected to persist well into next year.",
-        "The UN Security Council took up the protection of seafarers caught in armed conflict, UN News reported."
+        "More than 570 suspected meningitis cases have been reported in Gaza since mid-October, four times the number in the same period last year, the World Health Organization said, according to UN News. Three people have died.",
+        "Suspected cholera and acute watery diarrhea cases in Somalia rose more than 60% in three weeks as flooding raised the risk of disease, the World Health Organization said, according to UN News.",
+        "Leaflets calling for free elections and free speech were dropped over Havana on Friday, CBS News reported. Cuban President Miguel Díaz-Canel called it a \"counterrevolutionary provocation.\" It was not immediately clear who organized it."
       ],
       "sources": [
         {
-          "title": "UN on the El Niño record",
-          "outlet": "Phys.org",
-          "url": "https://phys.org/news/2026-12-el-nio-strongest.html"
-        },
-        {
-          "title": "How long El Niño may last, per UN",
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year"
-        },
-        {
-          "title": "Security Council on seafarer protection",
+          "title": "Meningitis cases in Gaza",
           "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168924"
+          "url": "https://news.un.org/en/story/2026/12/1168934"
+        },
+        {
+          "title": "Cholera cases in Somalia",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168932"
+        },
+        {
+          "title": "Leaflets dropped over Havana",
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
         }
       ],
-      "updatedAt": "2026-12-04T05:33:32-06:00"
+      "updatedAt": "2026-12-05T05:33:31-06:00"
     },
     "market": {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "body": [
-        "These are the most recent closes, from Thursday, December 3. The S&P 500 rose 0.06%. The Dow fell 0.2%. The Nasdaq rose 0.34%.",
-        "The 10-year Treasury yield was unchanged at 5.08%. Oil fell 3.02%. Gold rose 2.48%. The US Dollar Index rose 0.19%."
+        "Markets were closed Saturday; these are Friday's closes from December 4. The S&P 500 fell 1.47%. The Dow fell 0.77%. The Nasdaq fell 2.37%.",
+        "The 10-year Treasury yield fell 5 basis points to 5.02%. Oil fell 1.53%. Gold rose 1.3%. The US Dollar Index fell 0.14%."
       ],
-      "updatedAt": "2026-12-04T05:33:32-06:00"
+      "updatedAt": "2026-12-05T05:33:31-06:00"
     }
   },
   "scripture": {
-    "reference": "Psalm 5:3",
-    "theme": "prayer"
+    "reference": "Psalm 29:11",
+    "theme": "peace"
   },
   "notes": [
-    "feed: prefetch missing or stale, used search only",
-    "all news sections: written from search headlines only, no article text read",
-    "local: all three items single source headline",
-    "state: both items single source WSMV headlines",
-    "federal: unemployment claims single source (ABC News headline); appeals court ballroom ruling skipped, date could not be confirmed",
-    "international: El Nino from Phys.org and SCMP headlines; Security Council item single source (UN News headline)",
-    "scripture: prayer theme; politics and courts in lead stories, injury follow-up in local"
+    "feed: fetched 2026-12-04T18:21Z, about 17 hours old; later developments may be missing",
+    "local: MLGW item is headline only, single source",
+    "state: nuclear campus item from Tennessee Lookout listing text only; both state stories single source",
+    "federal: arch ruling single source (AP via PBS NewsHour)",
+    "international: Gaza and Somalia items from UN News only; Cuba item from CBS News only",
+    "scripture: peace theme; deaths in international stories"
   ]
 }
