@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-04T10:44:01.582Z",
-  "asOf": "2026-12-03",
-  "marketStatus": "open",
+  "fetchedAt": "2026-12-05T02:58:37.450Z",
+  "asOf": "2026-12-04",
+  "marketStatus": "closed",
   "items": [
     {
       "id": "sp500",
       "label": "S&P 500",
-      "value": 7405.98,
-      "change": 4.72,
-      "changePct": 0.06,
+      "value": 7297.07,
+      "change": -108.91,
+      "changePct": -1.47,
       "unit": "points"
     },
     {
       "id": "dow",
       "label": "Dow",
-      "value": 51156.87,
-      "change": -100.45,
-      "changePct": -0.2,
+      "value": 50760.79,
+      "change": -396.08,
+      "changePct": -0.77,
       "unit": "points"
     },
     {
       "id": "nasdaq",
       "label": "Nasdaq",
-      "value": 24773.02,
-      "change": 84.01,
-      "changePct": 0.34,
+      "value": 24186.78,
+      "change": -586.24,
+      "changePct": -2.37,
       "unit": "points"
     },
     {
       "id": "us10y",
       "label": "10-yr Treasury",
-      "value": 5.08,
-      "change": 0,
-      "changePct": 0,
+      "value": 5.02,
+      "change": -0.05,
+      "changePct": -1.06,
       "unit": "percent"
     },
     {
       "id": "wti",
       "label": "Oil (WTI)",
-      "value": 84.36,
-      "change": -2.63,
-      "changePct": -3.02,
+      "value": 83.07,
+      "change": -1.29,
+      "changePct": -1.53,
       "unit": "usd"
     },
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3770.9,
-      "change": 91.4,
-      "changePct": 2.48,
+      "value": 3820.1,
+      "change": 49.2,
+      "changePct": 1.3,
       "unit": "usd"
     },
     {
       "id": "dxy",
       "label": "US Dollar Index",
-      "value": 105.04,
-      "change": 0.2,
-      "changePct": 0.19,
+      "value": 104.9,
+      "change": -0.14,
+      "changePct": -0.14,
       "unit": "index"
     }
   ],
